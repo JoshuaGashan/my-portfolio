@@ -57,7 +57,7 @@ function App() {
         <Container maxWidth="md" sx={{ pt: 15, pb: 10 }}>
           <Box textAlign="center">
             <Typography variant="h1" sx={{ fontWeight: 800, mb: 2, fontSize: { xs: '3rem', md: '5rem' } }}>
-              Hi, I'm Joshua
+              Hi, I'm Joshua Gashan
             </Typography>
             <Typography variant="h4" color="textSecondary" sx={{ mb: 4 }}>
               BSc (Hons) in Data Science | Software Engineer | Full-Stack Developer
